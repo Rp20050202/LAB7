@@ -1,2 +1,3 @@
 This is my first Git file
 Adding second line
+Feature 1 changes
